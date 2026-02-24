@@ -1,6 +1,8 @@
 import fs from 'fs'
 import path from 'path'
 import { useState, useMemo } from 'react'
+import Layout from './_layout'
+import EventCard from '../components/EventCard'
 
 function formatDateLabel(d){
   if(!d) return ''
@@ -55,6 +57,7 @@ export default function Home({ events }) {
   },[filtered])
 
   return (
+    <Layout>
     <main className="container py-8">
       <h1 className="text-2xl font-bold mb-2">Family Weekend AI — Events (Eventfinda-style)</h1>
       <p className="text-sm text-gray-600 mb-4">Try region filter, date filters, and toggle calendar view.</p>
@@ -79,13 +82,7 @@ export default function Home({ events }) {
       {view === 'list' && (
         <div>
           {filtered.map((e,i)=> (
-            <div key={i} className="card flex items-start">
-              <div className="flex-1">
-                <a href={e.link} target="_blank" rel="noreferrer" className="title">{e.title}</a>
-                <div className="meta">{formatDateLabel(e.date)}</div>
-                <div className="mt-2 text-gray-700">{e.description}</div>
-              </div>
-            </div>
+            <EventCard key={i} e={e} />
           ))}
           {filtered.length===0 && <div className="text-gray-600">No events match your filters.</div>}
         </div>
@@ -112,6 +109,7 @@ export default function Home({ events }) {
       )}
 
     </main>
+    </Layout>
   )
 }
 

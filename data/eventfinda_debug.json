@@ -1,0 +1,302 @@
+[
+  {
+    "class": "first  dropdown events",
+    "text": "Find Events",
+    "link": "/whatson/events/new-zealand"
+  },
+  {
+    "class": "  tours",
+    "text": "Tours & Festivals",
+    "link": "/tours-festivals"
+  },
+  {
+    "class": "  attractions",
+    "text": "Venues",
+    "link": "/venues"
+  },
+  {
+    "class": "  newsandcomps",
+    "text": "News",
+    "link": "/news"
+  },
+  {
+    "class": "  faqandsupport",
+    "text": "Support",
+    "link": "https://support.eventfinda.co.nz"
+  },
+  {
+    "class": "  selltickets",
+    "text": "Sell Tickets",
+    "link": "/ticketing/"
+  },
+  {
+    "class": "  advertising",
+    "text": "Advertise With Eventfinda",
+    "link": "/ticketing/advertising/"
+  },
+  {
+    "class": "country",
+    "text": "New Zealand",
+    "link": "#none"
+  },
+  {
+    "class": "separator",
+    "text": "/",
+    "link": ""
+  },
+  {
+    "class": "location",
+    "text": "Change Your Location",
+    "link": "#none"
+  },
+  {
+    "class": "",
+    "text": "Find Events",
+    "link": "/whatson/events/new-zealand"
+  },
+  {
+    "class": "",
+    "text": "Tours & Festivals",
+    "link": "/tours-festivals"
+  },
+  {
+    "class": "",
+    "text": "Venues",
+    "link": "/venues"
+  },
+  {
+    "class": "",
+    "text": "News",
+    "link": "/news"
+  },
+  {
+    "class": "",
+    "text": "Artists",
+    "link": "/artists"
+  },
+  {
+    "class": "",
+    "text": "Create Event",
+    "link": "/add-event"
+  },
+  {
+    "class": "",
+    "text": "My Eventfinda",
+    "link": "/members"
+  },
+  {
+    "class": "",
+    "text": "Concerts & Gig Guide",
+    "link": "/concerts-gig-guide/events/new-zealand"
+  },
+  {
+    "class": "",
+    "text": "Exhibitions",
+    "link": "/exhibitions/events/new-zealand"
+  },
+  {
+    "class": "",
+    "text": "Festivals & Lifestyle",
+    "link": "/lifestyle/events/new-zealand"
+  },
+  {
+    "class": "",
+    "text": "Performing Arts",
+    "link": "/arts/events/new-zealand"
+  },
+  {
+    "class": "",
+    "text": "Sports & Outdoors",
+    "link": "/sports/events/new-zealand"
+  },
+  {
+    "class": "",
+    "text": "Workshops, Conferences & Classes",
+    "link": "/workshops-conferences-classes/events/new-zealand"
+  },
+  {
+    "class": "",
+    "text": "Account Support",
+    "link": "https://support.eventfinda.co.nz/hc/en-gb/categories/200198384-For-Consumers"
+  },
+  {
+    "class": "",
+    "text": "Listing Events",
+    "link": "https://support.eventfinda.co.nz/hc/en-gb/categories/200195160-For-Event-Promoters"
+  },
+  {
+    "class": "",
+    "text": "Event Ticketing",
+    "link": "/ticketing/"
+  },
+  {
+    "class": "",
+    "text": "Advertising for Promoters & Event Organisers",
+    "link": "/ticketing/advertising/"
+  },
+  {
+    "class": "",
+    "text": "Advertising for Agencies",
+    "link": "https://support.eventfinda.co.nz/hc/en-gb/articles/202919120-How-to-reach-New-Zealand-s-best-online-audience"
+  },
+  {
+    "class": "",
+    "text": "Ticket Purchase Terms & Conditions",
+    "link": "/about/ticket-purchase-terms-policies"
+  },
+  {
+    "class": "",
+    "text": "Ticketing Code of Practice",
+    "link": "https://cdn.eventfinda.co.nz/EVANZ-Simplified-Consumer-Code.pdf"
+  },
+  {
+    "class": "",
+    "text": "Eventfinda Ticket Outlets",
+    "link": "/about/ticket-outlets"
+  },
+  {
+    "class": "",
+    "text": "Sustainability",
+    "link": "/about/sustainability"
+  },
+  {
+    "class": "",
+    "text": "MCH Partnership",
+    "link": "/about/mch-partnership"
+  },
+  {
+    "class": "",
+    "text": "Careers at Eventfinda",
+    "link": "/about/jobs"
+  },
+  {
+    "class": "",
+    "text": "Contact Us",
+    "link": "https://support.eventfinda.co.nz/hc/en-gb"
+  },
+  {
+    "class": "",
+    "text": "Developer API",
+    "link": "/api/v2/index"
+  },
+  {
+    "class": "",
+    "text": "Terms Of Service",
+    "link": "/about/terms-of-service"
+  },
+  {
+    "class": "",
+    "text": "Privacy Policy",
+    "link": "/about/privacy-policy"
+  },
+  {
+    "class": "list-inline-item",
+    "text": "Copyright © 2005–2026 Eventfinda Limited",
+    "link": ""
+  },
+  {
+    "class": "list-inline-item facebook",
+    "text": "",
+    "link": "https://www.facebook.com/EventfindaNZ"
+  },
+  {
+    "class": "list-inline-item linkedin",
+    "text": "",
+    "link": "https://www.linkedin.com/company/eventfinda"
+  },
+  {
+    "class": "list-inline-item instagram",
+    "text": "",
+    "link": "http://instagram.com/eventfindanz"
+  },
+  {
+    "class": "list-inline-item shielded",
+    "text": "",
+    "link": ""
+  },
+  {
+    "class": "nav-item active",
+    "text": "New Zealand",
+    "link": "#none"
+  },
+  {
+    "class": "nav-item ",
+    "text": "Australia",
+    "link": "https://www.eventfinda.com.au?from_country=nz"
+  },
+  {
+    "class": "nav-item ",
+    "text": "Singapore",
+    "link": "https://www.eventfinda.sg?from_country=nz"
+  },
+  {
+    "class": "nav-item ",
+    "text": "Austria",
+    "link": "http://www.wohintipp.at?from_country=nz"
+  },
+  {
+    "class": "selected",
+    "text": "New Zealand\n    \n         \n                              \n          \n            Whangārei\n          \n        \n                              \n          \n            Auckland\n          \n        \n                              \n          \n            Hamilton\n          \n        \n                              \n          \n            Hawke's Bay / Gisborne\n          \n        \n                          ",
+    "link": "/change-location?pref_location_id=-1"
+  },
+  {
+    "class": "",
+    "text": "Whangārei",
+    "link": "/change-location?pref_location_id=7051"
+  },
+  {
+    "class": "",
+    "text": "Auckland",
+    "link": "/change-location?pref_location_id=2"
+  },
+  {
+    "class": "",
+    "text": "Hamilton",
+    "link": "/change-location?pref_location_id=42"
+  },
+  {
+    "class": "",
+    "text": "Hawke's Bay / Gisborne",
+    "link": "/change-location?pref_location_id=6"
+  },
+  {
+    "class": "",
+    "text": "Rotorua",
+    "link": "/change-location?pref_location_id=57"
+  },
+  {
+    "class": "",
+    "text": "Napier",
+    "link": "/change-location?pref_location_id=67"
+  },
+  {
+    "class": "",
+    "text": "Palmerston North",
+    "link": "/change-location?pref_location_id=83"
+  },
+  {
+    "class": "",
+    "text": "Taranaki",
+    "link": "/change-location?pref_location_id=7"
+  },
+  {
+    "class": "",
+    "text": "Wellington",
+    "link": "/change-location?pref_location_id=363"
+  },
+  {
+    "class": "",
+    "text": "Tauranga",
+    "link": "/change-location?pref_location_id=59"
+  },
+  {
+    "class": "",
+    "text": "Christchurch",
+    "link": "/change-location?pref_location_id=110"
+  },
+  {
+    "class": "",
+    "text": "Dunedin",
+    "link": "/change-location?pref_location_id=126"
+  }
+]

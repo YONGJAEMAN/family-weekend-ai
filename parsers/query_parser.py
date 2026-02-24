@@ -18,6 +18,7 @@ WEEKDAY_MAP = {
     '월': 0, '화': 1, '수': 2, '목': 3, '금': 4, '토': 5, '일': 6
 }
 
+
 def parse_age(text):
     # match patterns like '7살', '7세', '만 7세', '7~9세'
     m = re.search(r'(\d{1,2})\s*(?:살|세)', text)
@@ -122,44 +123,6 @@ def parse_query(text):
     keywords = [w for w in words if len(w) > 1]
     # simple stopwords (Korean + English) to filter from keywords
     stopwords = set(['에서','근처','있나','찾아줘','추천해줘','좋아할','만한','있는','위한','near','in','at','for','the','rainy','rain','indoors','indoor','outdoor','outdoors','free','paid','kids','child','children','yo','yr','year'])
-    # filter keywords
-    keywords = [w for w in keywords if w.lower() not in stopwords]
-    res['keywords'] = keywords
-    return res
-    # indoor/outdoor
-    if '실내' in t or '실내에서' in t or '비 오는' in t:
-        res['indoor'] = True
-    if '실외' in t or '야외' in t:
-        res['indoor'] = False
-    # free/paid
-    if '무료' in t:
-        res['free'] = True
-    if '유료' in t:
-        res['free'] = False
-    # age
-    age = parse_age(t)
-    if isinstance(age, tuple):
-        res['age_min'], res['age_max'] = age
-    elif isinstance(age, int):
-        res['age_min'] = age
-        res['age_max'] = age
-    # gender
-    if '여아' in t or '여자' in t or '딸' in t:
-        res['gender'] = 'female'
-    if '남아' in t or '남자' in t or '아들' in t:
-        res['gender'] = 'male'
-    # date
-    dt = parse_date(t)
-    res['date'] = dt
-    # location
-    loc = parse_location(t)
-    res['suburb'] = loc
-    # keywords: extract remaining nouns-ish (naive)
-    # remove matched phrases
-    cleaned = re.sub(r'\d{1,4}[년월일./-]|\d{1,2}시|\d{1,2}분|\d{1,2}살|\b(오늘|내일|모레|주말|이번|다음)\b', '', t)
-    # extract alphanumeric and Korean syllables as keywords
-    words = re.findall(r'[A-Za-z0-9\uAC00-\uD7A3]+', cleaned)
-    keywords = [w for w in words if len(w) > 1]
     # filter keywords
     keywords = [w for w in keywords if w.lower() not in stopwords]
     res['keywords'] = keywords
