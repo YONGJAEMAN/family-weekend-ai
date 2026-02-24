@@ -3,18 +3,34 @@ import path from 'path'
 
 export default function Home({ events }) {
   return (
-    <main style={{ padding: 24, fontFamily: 'Arial, sans-serif' }}>
-      <h1>Family Weekend AI — Sample Events</h1>
-      <p>Data source: local JSON (auckland_council_events.cleaned.json)</p>
-      <ul>
+    <main className="container py-8">
+      <h1 className="text-2xl font-bold mb-2">Family Weekend AI — Sample Events</h1>
+      <p className="text-sm text-gray-600 mb-4">Data source: local JSON (auckland_council_events.cleaned.json)</p>
+
+      <div className="mb-4">
+        <input id="search" placeholder="Search title or description..." className="w-full p-2 border rounded" />
+      </div>
+
+      <div id="list">
         {events.map((e, i) => (
-          <li key={i} style={{ marginBottom: 12 }}>
-            <a href={e.link} target="_blank" rel="noreferrer"><strong>{e.title}</strong></a>
-            <div>{e.date}</div>
-            <div style={{ color: '#555' }}>{e.description}</div>
-          </li>
+          <div key={i} className="card">
+            <a href={e.link} target="_blank" rel="noreferrer" className="title">{e.title}</a>
+            <div className="meta">{e.date}</div>
+            <div className="mt-2 text-gray-700">{e.description}</div>
+          </div>
         ))}
-      </ul>
+      </div>
+
+      <script dangerouslySetInnerHTML={{ __html: `
+        const input = document.getElementById('search');
+        input.addEventListener('input', function(e){
+          const q = this.value.toLowerCase();
+          document.querySelectorAll('#list .card').forEach(card=>{
+            const text = card.innerText.toLowerCase();
+            card.style.display = text.includes(q) ? '' : 'none';
+          })
+        })
+      `}} />
     </main>
   )
 }
