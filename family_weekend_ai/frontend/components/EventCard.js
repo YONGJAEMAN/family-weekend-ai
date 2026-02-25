@@ -1,4 +1,4 @@
-export default function EventCard({e}){
+export default function EventCard({e, idx}){
   const placeholder = '/_event_placeholder.png'
   const imgSrc = e.image || `https://source.unsplash.com/640x480/?${encodeURIComponent(e.title||'family')}`
   return (
@@ -8,6 +8,9 @@ export default function EventCard({e}){
       </div>
       <div className="mt-3 md:mt-0 md:flex-1">
         <a href={e.link} target="_blank" rel="noreferrer" className="title">{e.title}</a>
+        <div style={{marginTop:6}}>
+          <a href={"/events/"+propsIndex(e)} className="btn" style={{textDecoration:'none',marginRight:8}}>View details</a>
+        </div>
         <div className="meta">{e.date}</div>
         <p className="mt-2 text-gray-700 text-sm">{e.description}</p>
         <div className="mt-3 flex items-center justify-between">

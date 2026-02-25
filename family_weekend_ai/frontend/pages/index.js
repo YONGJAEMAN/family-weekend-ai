@@ -1,7 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import { useState, useMemo } from 'react'
-import Layout from './_layout'
+import Layout from '../components/Layout'
 import EventCard from '../components/EventCard'
 
 function formatDateLabel(d){
@@ -82,7 +82,7 @@ export default function Home({ events }) {
       {view === 'list' && (
         <div>
           {filtered.map((e,i)=> (
-            <EventCard key={i} e={e} />
+            <EventCard key={i} e={e} idx={i} />
           ))}
           {filtered.length===0 && <div className="text-gray-600">No events match your filters.</div>}
         </div>
